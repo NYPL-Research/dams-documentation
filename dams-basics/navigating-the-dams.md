@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Navigation
+title: Navigating the DAMS
 permalink: /basics/navigation
 parent: DAMS › Basics
 nav_order: 4
