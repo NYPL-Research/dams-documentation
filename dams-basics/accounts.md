@@ -2,7 +2,7 @@
 layout: page
 title: Accounts
 permalink: /basics/accounts
-parent: DAMS Basics
+parent: DAMS › Basics
 nav_order: 1
 has_toc: true
 last_modified_date: 2026-11-17 # manually updated date

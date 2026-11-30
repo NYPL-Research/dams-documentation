@@ -2,7 +2,7 @@
 layout: page
 title: Navigation
 permalink: /basics/navigation
-parent: DAMS Basics
+parent: DAMS › Basics
 nav_order: 4
 has_toc: true
 last_modified_date: 2026-11-17 # manually updated date
