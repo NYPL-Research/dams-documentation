@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Policies
+title: External Resources
 permalink: /resources/external
 parent: Resources
 nav_order: 2
