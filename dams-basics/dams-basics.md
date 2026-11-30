@@ -1,13 +1,13 @@
 ---
 layout: page
-title: DAMS Basics
+title: DAMS › Basics
 permalink: /basics/
 nav_order: 2
 has_toc: true
-last_modified_date: 2026-11-17 # manually updated date
+last_modified_date: 2026-11-30 # manually updated date
 ---
 
-# DAMS Basics
+# DAMS › Basics
 
 {: .highlight-title }
 > 🚧 Under Construction
