@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Policies
-permalink: /resources/policies
+permalink: /resources/policies/
 parent: Resources
 nav_order: 1
 has_toc: true

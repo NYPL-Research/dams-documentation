@@ -1,7 +1,7 @@
 ---
 layout: page
 title: External Resources
-permalink: /resources/external
+permalink: /resources/external/
 parent: Resources
 nav_order: 2
 has_toc: true

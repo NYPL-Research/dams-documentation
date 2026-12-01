@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Resources
-permalink: /resources
+permalink: /resources/
 nav_order: 5
 has_toc: true
 last_modified_date: 2026-11-30 # manually updated date
