@@ -8,7 +8,7 @@ has_toc: true
 last_modified_date: 2026-12-01 # manually updated date
 ---
 
-# External Resources
+# Glossary
 
 {: .highlight-title }
 > 🚧 Under Construction
