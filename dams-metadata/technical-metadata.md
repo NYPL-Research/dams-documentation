@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Technical Metadata
-permalink: /metadata/rights/
+permalink: /metadata/technical/
 parent: DAMS › Metadata
 nav_order: 4
 has_toc: true
