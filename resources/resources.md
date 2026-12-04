@@ -9,10 +9,7 @@ last_modified_date: 2026-11-30 # manually updated date
 
 # Resources
 
-{: .highlight-title }
-> 🚧 Under Construction
->
-> This page is still being developed.
+These pages provide additional context and links related to the New York Public Library Digital Asset Management System (NYPL DAMS)
 
 {:toc}
 
