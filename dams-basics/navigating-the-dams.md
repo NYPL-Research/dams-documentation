@@ -30,7 +30,7 @@ last_modified_date: 2026-11-17 # manually updated date
 * Within each division folder (named with its [`[Division Code]`](/dams-documentation/basics/navigation/#research-library-and-division-codes)), you will find:  
   * A folder for ingested assets (`_[Division Code] Ingest Area`) that have not yet been matched to source description that determines their target location in the DAMS  
   * A folder for items without collections (`_[Division Code] Items Without Collections`) that contains items not part of a collection  
-  * Collection folders
+  * [Collection folders](/dams-documentation/basics/navigation/#collections)
 
 ## Research Library and Division Codes
 
