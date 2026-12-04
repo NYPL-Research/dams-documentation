@@ -15,7 +15,7 @@ This page details metadata that tracks information that supports and documents d
 {: .highlight-title }
 > 🚧 Under Construction
 >
-> This page is still being developed. While further documentation is being developed, a full list of descriptive metadata fields can be found in the [NYPL DAMS API Field Names](https://docs.google.com/spreadsheets/d/1pegPFDVhbP48-PigalJYagihSUi2AbisgOe1eQwMBM8/edit?gid=1663842622#gid=1663842622&fvid=437617481) spreadsheet.
+> This page is still being developed. While further documentation is being developed, a full list of administrative metadata fields can be found in the [NYPL DAMS API Field Names](https://docs.google.com/spreadsheets/d/1pegPFDVhbP48-PigalJYagihSUi2AbisgOe1eQwMBM8/edit?gid=1663842622#gid=1663842622&fvid=437617481) spreadsheet.
 
 ## Where Administrative Metadata Appears
 
