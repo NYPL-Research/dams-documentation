@@ -10,10 +10,6 @@ last_modified_date: 2026-12-04 # manually updated date
 
 # Rights Metadata
 
-
-
-# Rights Metadata
-
 This page details metadata that documents legal, licensing, and privacy terms governing asset access, reuse, and distribution of digital assets
 
 {: .highlight-title }
