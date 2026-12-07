@@ -2,6 +2,7 @@
 layout: page
 title: Common Actions
 permalink: /basics/actions/
+parent: DAMS › Basics
 nav_order: 5
 has_toc: true
 last_modified_date: 2026-12-04 # manually updated date
