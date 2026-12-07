@@ -3,9 +3,9 @@ layout: page
 title: Technical Metadata
 permalink: /metadata/technical/
 parent: DAMS › Metadata
-nav_order: 4
+nav_order: 5
 has_toc: true
-last_modified_date: 2026-12-04 # manually updated date
+last_modified_date: 2026-12-07 # manually updated date
 ---
 
 # Technical Metadata

@@ -3,9 +3,9 @@ layout: page
 title: Administrative Metadata
 permalink: /metadata/administrative/
 parent: DAMS › Metadata
-nav_order: 3
+nav_order: 4
 has_toc: true
-last_modified_date: 2026-12-04 # manually updated date
+last_modified_date: 2026-12-07 # manually updated date
 ---
 
 # Administrative Metadata
