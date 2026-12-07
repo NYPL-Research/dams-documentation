@@ -19,4 +19,4 @@ This page details metadata that documents legal, licensing, and privacy terms go
 
 ## Where Rights Metadata Appears
 
-* Rights metadata is configured exclusively at the folder level in the DAMS ([**Collection**](/dams-documentation/basics/navigation/#collection), [**Subcollection**](/dams-documentation/basics/navigation/#collection), [**Item**](/dams-documentation/basics/navigation/#collection))
+* Rights metadata is configured exclusively at the folder level in the DAMS ([**Collection**](/dams-documentation/basics/navigation/#collections), [**Subcollection**](/dams-documentation/basics/navigation/#subcollections), [**Item**](/dams-documentation/basics/navigation/#items))
