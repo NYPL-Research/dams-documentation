@@ -3,7 +3,7 @@ layout: page
 title: Rights Metadata
 permalink: /metadata/rights/
 parent: DAMS › Metadata
-nav_order: 2
+nav_order: 3
 has_toc: true
 last_modified_date: 2026-12-07 # manually updated date
 ---
