@@ -15,7 +15,5 @@ The DAMS is NYPL's designated platform for managing access to digitized and born
 This documentation site covers:
 * [DAMS › Basics](/dams-documentation/basics/)
 * [DAMS › Metadata](/dams-documentation/metadata/)
-* [Resources](/dams-documentation/resources/)
-* [Contact](/dams-documentation/contact/)
 
 For information about DAMS policies see [Resources › Policies](/dams-documentation/resources/policies/).
