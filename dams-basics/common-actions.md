@@ -42,7 +42,7 @@ All files in DAMS are access copies, and can be downloaded in their original for
 
 ## See Also
 
-* [Collections 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHADITLU) (access via **NYPL DAMS** › **⚙️** › **Help center**)   
+* [Collections 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHAUIJ_8) (access via **NYPL DAMS** › **⚙️** › **Help center**)   
 * [Virtual Folders 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHADITLU) (access via **NYPL DAMS** › **⚙️** › **Help center**)   
 * [Share 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHD34IAC) (access via **NYPL DAMS** › **⚙️** › **Help center**)   
 * [Download 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHAP7EYX) (access via **NYPL DAMS** › **⚙️** › **Help center**) 
