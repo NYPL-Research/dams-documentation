@@ -83,7 +83,7 @@ There are three types of folders within the **Research Library Collections** hie
 #### Subcollections
 
 * Subcollections are intermediary records within collections that can have [descriptive](/dams-documentation/metadata/descriptive/) and [rights](/dams-documentation/metadata/rights/) metadata and provide structure to items  
-  * If you are familiar with the Metadata Management System (MMS), subcollections correspond with MMS’s container record  
+  * If you are familiar with the Metadata Management System (MMS), subcollections correspond with MMS's container record  
 * Subcollections must be structured within a collection  
   * A collection can have zero or an unlimited number of subcollections  
 * Subcollections can contain other subcollections and/or items
@@ -93,7 +93,7 @@ There are three types of folders within the **Research Library Collections** hie
 * Items represent the most granular unit that can have [descriptive](/dams-documentation/metadata/descriptive/) and [rights](/dams-documentation/metadata/rights/) metadata available in the DAMS  
 * What constitutes an item can vary by context and level of description  
   * Items in the DAMS often correspond to a single physical or intellectual object but can also represent a complex object with many subparts or files  
-* Items must be structured either within a collection or within the division’s folder for items without collections (`_[Division Code] Items Without Collections`)  
+* Items must be structured either within a collection or within the division's folder for items without collections (`_[Division Code] Items Without Collections`)  
 * Items can contain zero or an unlimited number of files
 
 ### Files

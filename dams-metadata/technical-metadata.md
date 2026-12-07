@@ -10,7 +10,7 @@ last_modified_date: 2026-12-07 # manually updated date
 
 # Technical Metadata
 
-This page details metadata that represents properties of the digital asset as a file
+This page details metadata that represents properties of a digital file
 
 {: .highlight-title }
 > 🚧 Under Construction

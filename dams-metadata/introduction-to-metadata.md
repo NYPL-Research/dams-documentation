@@ -5,7 +5,7 @@ permalink: /metadata/introduction/
 parent: DAMS › Metadata
 nav_order: 1
 has_toc: true
-last_modified_date: 2026-12-01 # manually updated date
+last_modified_date: 2026-12-07 # manually updated date
 ---
 
 # Introduction to Metadata
@@ -21,10 +21,10 @@ last_modified_date: 2026-12-01 # manually updated date
 
 | Type | Definition | Examples | Folder-Level? | File-Level? | Source |
 | ------ | ------------- | ----------- | ----------- | ----------- | ----------- |
-| Descriptive metadata | identifies and describes digital assets to support search, browsing, and discovery | title<br>origin info (date, publisher)<br>subject headings | ✅ | only <b>Language and Script</b> | can be synced with a finding aid, catalog record, or DAMS-only |
-| Rights metadata | documents legal, licensing, and privacy terms governing asset access, reuse, and distribution of digital assets | copyright status<br>copyright holder<br>publication status  | ✅ | ❌ | DAMS-only |
-| Administrative metadata | tracks information that supports and documents digital reformatting processes | barcode<br>digitizer<br>sequence number |  ❌ | ✅ | JSON sidecars |
-| Technical metadata | represents properties of the digital asset as a file | file size<br>aspect ratio<br>date file was created |  ❌ | ✅ | file itself |
+| Descriptive metadata | identifies and describes digital assets to support search, browsing, and discovery | title; origin info (date, publisher); subject headings | ✅ | only <b>Language and Script</b> | can be synced with a finding aid, catalog record, or DAMS-only |
+| Rights metadata | documents legal, licensing, and privacy terms governing asset access, reuse, and distribution of digital files | copyright status; copyright holder; approved use  | ✅ | ❌ | DAMS-only |
+| Administrative metadata | tracks information that supports and documents digital reformatting processes | barcode; digitizer; sequence number |  ❌ | ✅ | JSON sidecars |
+| Technical metadata | represents properties of a digital file | file size; aspect ratio; date file was created |  ❌ | ✅ | embedded within file itself, e.g. Exif data |
 
 ## Types of Metadata in NYPL DAMS
 
@@ -44,5 +44,5 @@ last_modified_date: 2026-12-01 # manually updated date
 
 ## See Also
 
-* [Metadata Fields 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHD4GOS7) (access via **NYPL DAMS** › **⚙️** › **Help center**) for Orange Logic’s documentation on its metadata functionality  
-* [Tags 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHD3LX2A) (access via **NYPL DAMS** › **⚙️** › **Help center**) for Orange Logic’s documentation on tags
+* [Metadata Fields 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHD4GOS7) (access via **NYPL DAMS** › **⚙️** › **Help center**) for Orange Logic's documentation on its metadata functionality  
+* [Tags 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHD3LX2A) (access via **NYPL DAMS** › **⚙️** › **Help center**) for Orange Logic's documentation on tags

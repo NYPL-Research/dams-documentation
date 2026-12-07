@@ -34,7 +34,7 @@ The **Share** window in DAMS provides the following options:
 * Internal: Copy links to the assets in the DAMS, which will only be viewable by users with a DAMS account   
 * Public: Create an expirable link to assets and folders and share the link with users with or without DAMS accounts  
 * Embed: Copy existing public embed links or iframe codes or create custom embed links  
-* PDF: Add each asset’s thumbnail to a PDF and save the PDF to a folder in the DAMS, download it to your computer, or send it to other DAMS users
+* PDF: Add each asset's thumbnail to a PDF and save the PDF to a folder in the DAMS, download it to your computer, or send it to other DAMS users
 
 ## Download
 

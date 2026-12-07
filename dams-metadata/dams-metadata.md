@@ -9,7 +9,7 @@ last_modified_date: 2026-12-04 # manually updated date
 
 # DAMS › Metadata
 
-These pages provide guidelines for the creation and maintenance of metadata in the Library’s Digital Asset Management System (DAMS)
+These pages provide guidelines for the creation and maintenance of metadata in the Library's Digital Asset Management System (DAMS)
 
 {:toc}
 

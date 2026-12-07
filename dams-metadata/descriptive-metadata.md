@@ -23,7 +23,7 @@ This page details metadata that identifies and describes digital assets to suppo
   * These elements have been configured in the underlying DAMS software (Orange Logic) by the Library, so the exact data structure and level of complexity will vary from the official MODS standard  
   * Some complex metadata elements (**Additional Title Info**, **Origin Info**, **Subject Info**) are configured as nodes, with structured subfields stored in a nested record  
     * These elements may open in a separate record view when selected to view or edit  
-  * Local content standards for MODS-aligned elements can be found for the time being in the [MMS › Metadata › By Element](https://nypl-research.github.io/metadata-documentation/metadata/element/) section of the [Metadata Services’ documentation site](https://nypl-research.github.io/metadata-documentation/)
+  * Local content standards for MODS-aligned elements can be found for the time being in the [MMS › Metadata › By Element](https://nypl-research.github.io/metadata-documentation/metadata/element/) section of the [Metadata Services' documentation site](https://nypl-research.github.io/metadata-documentation/)
 
 ## Where Descriptive Metadata Appears
 
