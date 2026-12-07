@@ -11,6 +11,11 @@ last_modified_date: 2026-12-07 # manually updated date
 # Descriptive Metadata
 {: .no_toc }
 
+{: .highlight-title }
+> 🚧 Under Construction
+>
+> This page is still being developed. While further documentation is being developed, a full list of descriptive metadata fields can be found in the [NYPL DAMS API Field Names](https://docs.google.com/spreadsheets/d/1pegPFDVhbP48-PigalJYagihSUi2AbisgOe1eQwMBM8/edit?gid=1663842622#gid=1663842622&fvid=2100932749) spreadsheet.
+
 ## Table of Contents
 {: .no_toc .text-delta }
 
@@ -18,11 +23,6 @@ last_modified_date: 2026-12-07 # manually updated date
 {:toc}
 
 This page details metadata that identifies and describes digital assets to support search, browsing, and discovery
-
-{: .highlight-title }
-> 🚧 Under Construction
->
-> This page is still being developed. While further documentation is being developed, a full list of descriptive metadata fields can be found in the [NYPL DAMS API Field Names](https://docs.google.com/spreadsheets/d/1pegPFDVhbP48-PigalJYagihSUi2AbisgOe1eQwMBM8/edit?gid=1663842622#gid=1663842622&fvid=2100932749) spreadsheet.
 
 ## Descriptive Metadata Basics
 
