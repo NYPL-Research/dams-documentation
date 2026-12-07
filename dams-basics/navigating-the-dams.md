@@ -13,11 +13,12 @@ last_modified_date: 2026-11-17 # manually updated date
 ## Folder Hierarchy
 
 * Everything within the DAMS is structured in a folder hierarchy  
-  * The [**Browser** side panel](https://link.orangelogic.com/CMS4/LMS/Home/Welcome/Platform-configuration/Main-Screen/-Search-Folders--and--See-Thru--in-the-Browser-Sidepanel) displays the hierarchy of the folders you have access to in the DAMS  
+  * The **Browser** side panel displays the hierarchy of the folders you have access to in the DAMS
+    * See [Browser side panel 🔒](https://link.orangelogic.com/CMS4/Permalinks/2P7YOHKBO24R) (access via **NYPL DAMS** › **⚙️** › **Help center**)
   * The **See-thru** toggle allows you to control the assets that display in the search results  
     * If **See-thru** is toggled on, assets within the opened folder and its subfolders will display  
     * If **See-thru** is toggled off, only assets within the opened folder will display  
-  * Any time you open a record or asset within the DAMS, you will see file path (also known as a breadcrumb) that indicates where in the folder hierarchy the record or asset you are viewing is located  
+  * Any time you open an asset within the DAMS, you will see file path (also known as a breadcrumb) that indicates where in the folder hierarchy the asset you are viewing is located  
 * Digitized research library collection material is structured in the DAMS within a hierarchical folder structure based on the division that holds the item:
 
    ```
@@ -63,10 +64,9 @@ last_modified_date: 2026-11-17 # manually updated date
   * **SCM**: Schomburg Manuscripts, Archives and Rare Books Division
   * **SCR**: Schomburg Jean Blackwell Hutson Research and Reference Division
 
-
 ## Asset Types
 
-Within the **Research Library Collections** hierarchy, you will encounter three kinds of assets
+Within the **Research Library Collections** hierarchy, you will encounter three categories of assets, each of which function as records with their own [metadata](/dams-documentation/metadata/introduction/)
 
 ### Folders
 
@@ -107,4 +107,10 @@ There are three types of folders within the **Research Library Collections** hie
   * Files lack their own [descriptive](/dams-documentation/metadata/descriptive/) and [rights](/dams-documentation/metadata/rights/) metadata as those metadata types are managed on the parent item record  
 * If you are familiar with the Metadata Management System (MMS), files correspond with MMS's capture record
 
-#### Supporting Assets
+### Supporting Assets
+
+* Supporting assets are metadata-only records that serve specific functions in the DAMS to support descriptive and rights metadata functionality, e.g.
+  * Name Record
+  * Additional Title Info
+  * Origin Info
+  * Subject Info
