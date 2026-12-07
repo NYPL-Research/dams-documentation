@@ -34,5 +34,5 @@ last_modified_date: 2026-12-04 # manually updated date
 {: .highlight-title }
 > 🚧 Under Construction
 >
-> This page is still being developed.
+> This section is still being developed.
 
