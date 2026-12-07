@@ -9,8 +9,15 @@ last_modified_date: 2026-12-07 # manually updated date
 ---
 
 # Rights Metadata
+{: .no_toc }
 
 This page details metadata that documents legal, licensing, and privacy terms governing asset access, reuse, and distribution of digital files
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
 
 {: .highlight-title }
 > 🚧 Under Construction
@@ -19,4 +26,4 @@ This page details metadata that documents legal, licensing, and privacy terms go
 
 ## Where Rights Metadata Appears
 
-* Rights metadata is configured exclusively at the folder level in the DAMS ([**Collection**](/dams-documentation/basics/navigation/#collection), [**Subcollection**](/dams-documentation/basics/navigation/#subcollection), [**Item**](/dams-documentation/basics/navigation/#item))
+* Rights metadata is configured exclusively at the folder level in the DAMS ([**Collection**](/dams-documentation/basics/navigation/#collections), [**Subcollection**](/dams-documentation/basics/navigation/#subcollections), [**Item**](/dams-documentation/basics/navigation/#items))

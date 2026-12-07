@@ -9,6 +9,13 @@ last_modified_date: 2026-11-17 # manually updated date
 ---
 
 # Navigating the DAMS
+{: .no_toc }
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
 
 ## Folder Hierarchy
 

@@ -9,6 +9,13 @@ last_modified_date: 2026-12-07 # manually updated date
 ---
 
 # Introduction to Metadata
+{: .no_toc }
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
 
 ## What is Metadata?
 

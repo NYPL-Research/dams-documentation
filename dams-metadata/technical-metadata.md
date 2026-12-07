@@ -9,8 +9,15 @@ last_modified_date: 2026-12-07 # manually updated date
 ---
 
 # Technical Metadata
+{: .no_toc }
 
 This page details metadata that represents properties of a digital file
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
 
 {: .highlight-title }
 > 🚧 Under Construction

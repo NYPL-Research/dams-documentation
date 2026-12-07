@@ -9,8 +9,15 @@ last_modified_date: 2026-12-04 # manually updated date
 ---
 
 # Common Actions
+{: .no_toc }
 
 This page covers actions users can take in the DAMS when they locate an asset
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
 
 ## Virtual Folders
 

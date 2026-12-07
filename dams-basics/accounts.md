@@ -9,8 +9,15 @@ last_modified_date: 2026-12-07 # manually updated date
 ---
 
 # User Accounts
+{: .no_toc }
 
 This page provides instructions on how to request a DAMS account, and the types of user groups you will be assigned to once you have an account in the system
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
 
 {: .highlight-title }
 > 🚧 Under Construction
