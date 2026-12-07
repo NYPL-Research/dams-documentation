@@ -8,7 +8,8 @@ last_modified_date: 2026-12-07 # manually updated date
 
 # DAMS Documentation
 
-## Welcome to the documentation site of the New York Public Library Digital Asset Management System (NYPL DAMS)
+Welcome to the documentation site of the New York Public Library Digital Asset Management System (NYPL DAMS)
+{: .fs-6 .fw-300 }
 
 The DAMS is NYPL's designated platform for managing access to digitized and born-digital collection assets and their associated metadata.
 
