@@ -19,9 +19,9 @@ last_modified_date: 2026-12-01 # manually updated date
 
 ## Types of Metadata
 
-| Type | Definition | Examples | Folder-Level? | Asset-Level? | Source |
+| Type | Definition | Examples | Folder-Level? | File-Level? | Source |
 | ------ | ------------- | ----------- | ----------- | ----------- | ----------- |
-| Descriptive metadata | identifies and describes digital assets to support search, browsing, and discovery | title<br>origin info (date, publisher)<br>subject headings | ✅ | only <b>Language and Asset</b> | can be synced with a finding aid, catalog record, or DAMS-only |
+| Descriptive metadata | identifies and describes digital assets to support search, browsing, and discovery | title<br>origin info (date, publisher)<br>subject headings | ✅ | only <b>Language and Script</b> | can be synced with a finding aid, catalog record, or DAMS-only |
 | Rights metadata | documents legal, licensing, and privacy terms governing asset access, reuse, and distribution of digital assets | copyright status<br>copyright holder<br>publication status  | ✅ | ❌ | DAMS-only |
 | Administrative metadata | tracks information that supports and documents digital reformatting processes | barcode<br>digitizer<br>sequence number |  ❌ | ✅ | JSON sidecars |
 | Technical metadata | represents properties of the digital asset as a file | file size<br>aspect ratio<br>date file was created |  ❌ | ✅ | file itself |

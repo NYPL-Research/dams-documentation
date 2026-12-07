@@ -64,9 +64,9 @@ last_modified_date: 2026-11-17 # manually updated date
   * **SCR**: Schomburg Jean Blackwell Hutson Research and Reference Division
 
 
-## Records Types
+## Asset Types
 
-Within the **Research Library Collections** hierarchy, you will encounter two kinds of records: folders and assets
+Within the **Research Library Collections** hierarchy, you will encounter three kinds of assets
 
 ### Folders
 
@@ -92,17 +92,19 @@ There are three types of folders within the **Research Library Collections** hie
 
 * Items represent the most granular unit that can have [descriptive](/dams-documentation/metadata/descriptive/) and [rights](/dams-documentation/metadata/rights/) metadata available in the DAMS  
 * What constitutes an item can vary by context and level of description  
-  * Items in the DAMS often correspond to a single physical or intellectual object but can also represent a complex object with many subparts or assets  
+  * Items in the DAMS often correspond to a single physical or intellectual object but can also represent a complex object with many subparts or files  
 * Items must be structured either within a collection or within the division’s folder for items without collections (`_[Division Code] Items Without Collections`)  
-* Items can contain zero or an unlimited number of assets
+* Items can contain zero or an unlimited number of files
 
-### Assets
+### Files
 
-* Every asset is automatically assigned a type by the DAMS based on what type of digital file it is, e.g.  
+* Every file is automatically assigned a type by the DAMS based on what type of digital file it is, e.g.  
   * Audio  
   * Image  
   * Video  
-* Assets can only be structured within a folder that represents an item  
-* Assets have [administrative](/dams-documentation/metadata/administrative/) and [technical](/dams-documentation/metadata/technical/) metadata  
-  * Assets lack their own [descriptive](/dams-documentation/metadata/descriptive/) and [rights](/dams-documentation/metadata/rights/) metadata as those metadata types are managed on the parent item record  
-* If you are familiar with the Metadata Management System (MMS), assets correspond with MMS’s capture record
+* Files can only be structured within a folder that represents an item  
+* Files have [administrative](/dams-documentation/metadata/administrative/) and [technical](/dams-documentation/metadata/technical/) metadata  
+  * Files lack their own [descriptive](/dams-documentation/metadata/descriptive/) and [rights](/dams-documentation/metadata/rights/) metadata as those metadata types are managed on the parent item record  
+* If you are familiar with the Metadata Management System (MMS), files correspond with MMS's capture record
+
+#### Supporting Assets

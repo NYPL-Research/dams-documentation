@@ -28,4 +28,4 @@ This page details metadata that identifies and describes digital assets to suppo
 ## Where Descriptive Metadata Appears
 
 * Descriptive metadata is largely configured at the folder level in the DAMS ([**Collection**](/dams-documentation/basics/navigation/#collections), [**Subcollection**](/dams-documentation/basics/navigation/#subcollections), [**Item**](/dams-documentation/basics/navigation/#items))  
-* A single descriptive metadata field (`Asset Language and Script`) is configured at the asset level in the DAMS
+* A single descriptive metadata field (`Asset Language and Script`) is configured at the file level in the DAMS

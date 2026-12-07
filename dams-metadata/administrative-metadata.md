@@ -19,4 +19,4 @@ This page details metadata that tracks information that supports and documents d
 
 ## Where Administrative Metadata Appears
 
-* Administrative metadata appears on every record in the DAMS but is most extensive at the asset level
+* Administrative metadata appears on every record in the DAMS but is most extensive at the file level
