@@ -36,7 +36,7 @@ last_modified_date: 2026-12-01 # manually updated date
   * `nypl-rights`  
     * `nypl-name` is used for fields in the rights-related **Name Record**  
   * `nypl-administrative`  
-* Out-of-the box fields in the DAMS generally have the namespace `CoreField`  
+* Out-of-the-box fields in the DAMS generally have the namespace `CoreField`  
   * Some of these are visible in the **Technical** and **OL Administrative Information** metadata panels, while others may be interacted with programmatically  
   * Many of these fields are read-only and cannot be edited by users  
 * Metadata fields that begin with `(Legacy)` are imported from systems that were used for the management of digital assets prior to the DAMS, such as the Metadata Management System (MMS)  
