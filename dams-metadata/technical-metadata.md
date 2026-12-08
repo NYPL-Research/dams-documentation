@@ -26,4 +26,4 @@ This page details metadata that represents properties of a digital file
 
 ## Where Technical Metadata Appears
 
-* Technical metadata is configured exclusively at the folder level in the DAMS
+* Technical metadata is configured exclusively at the file level in the DAMS
